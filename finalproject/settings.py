@@ -104,8 +104,8 @@ USE_TZ = True
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/6.1/howto/static-files/
 
-STATIC_URL = 'static/'
-
+#STATIC_URL = 'static/'
+STATIC_ROOT = BASE_DIR / 'static'
 
 # Ticketmaster Discovery API
 # https://developer.ticketmaster.com/products-and-docs/apis/discovery-api/v2/
