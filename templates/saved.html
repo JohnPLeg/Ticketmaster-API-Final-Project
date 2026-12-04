@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block title %}Saved Events | Ticketmaster API{% endblock %}
+
+{% block header %}
+    <h1 class="display-4">Saved Events</h1>
+    <h2 class="h3 fw-bold mb-4">Events you bookmarked for later</h2>
+    <a href="{% url 'index' %}" class="btn btn-primary text-uppercase">
+        <i class="bi bi-search"></i> Back to search
+    </a>
+{% endblock %}
+
+{% block content %}
+    <div id="results" class="bg-body shadow p-3">
+        {% for event in events %}
+            {% include 'event_card.html' with mode='saved' %}
+        {% empty %}
+            <p class="m-0 py-2">You have not saved any events yet.</p>
+        {% endfor %}
+    </div>
+{% endblock %}
